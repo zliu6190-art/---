@@ -1,0 +1,93 @@
+[
+  {
+    "id": "bone_grunt",
+    "name": "骨卒",
+    "baseHp": 34,
+    "baseDefense": 3,
+    "attackPower": 8,
+    "attackInterval": 1.5,
+    "attackRange": 0.8,
+    "moveSpeed": 0.85,
+    "rewardGold": 6,
+    "lootTableId": "normal_undead",
+    "tags": ["ground", "frontline"]
+  },
+  {
+    "id": "grave_bat",
+    "name": "墓蝠",
+    "baseHp": 22,
+    "baseDefense": 1,
+    "attackPower": 6,
+    "attackInterval": 1.1,
+    "attackRange": 0.6,
+    "moveSpeed": 1.35,
+    "rewardGold": 5,
+    "lootTableId": "normal_undead",
+    "tags": ["flying", "fast"]
+  },
+  {
+    "id": "shield_skeleton",
+    "name": "持盾骷髅",
+    "baseHp": 52,
+    "baseDefense": 7,
+    "attackPower": 10,
+    "attackInterval": 1.7,
+    "attackRange": 0.8,
+    "moveSpeed": 0.7,
+    "rewardGold": 8,
+    "lootTableId": "normal_undead",
+    "tags": ["ground", "tank"]
+  },
+  {
+    "id": "bone_archer",
+    "name": "骨弓手",
+    "baseHp": 28,
+    "baseDefense": 2,
+    "attackPower": 12,
+    "attackInterval": 1.6,
+    "attackRange": 3.2,
+    "moveSpeed": 0.75,
+    "rewardGold": 9,
+    "lootTableId": "normal_undead",
+    "tags": ["ranged"]
+  },
+  {
+    "id": "crypt_priest",
+    "name": "墓穴祭司",
+    "baseHp": 98,
+    "baseDefense": 5,
+    "attackPower": 16,
+    "attackInterval": 1.8,
+    "attackRange": 3.5,
+    "moveSpeed": 0.65,
+    "rewardGold": 22,
+    "lootTableId": "elite_undead",
+    "tags": ["elite", "support"]
+  },
+  {
+    "id": "stitched_butcher",
+    "name": "缝合屠夫",
+    "baseHp": 145,
+    "baseDefense": 8,
+    "attackPower": 22,
+    "attackInterval": 1.6,
+    "attackRange": 0.9,
+    "moveSpeed": 0.6,
+    "rewardGold": 28,
+    "lootTableId": "elite_undead",
+    "tags": ["elite", "brute"]
+  },
+  {
+    "id": "death_lord",
+    "name": "亡语领主",
+    "baseHp": 320,
+    "baseDefense": 10,
+    "attackPower": 30,
+    "attackInterval": 1.4,
+    "attackRange": 3.8,
+    "moveSpeed": 0.45,
+    "rewardGold": 80,
+    "lootTableId": "boss_undead",
+    "tags": ["boss", "summoner"]
+  }
+]

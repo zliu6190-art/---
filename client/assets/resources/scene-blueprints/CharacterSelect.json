@@ -1,0 +1,59 @@
+{
+  "scene": "CharacterSelect",
+  "description": "角色选择场景，展示 3 名远程角色的差异信息。",
+  "nodes": [
+    {
+      "name": "Canvas",
+      "components": ["Canvas", "UITransform", "Widget"]
+    },
+    {
+      "name": "CharacterCardRow",
+      "parent": "Canvas",
+      "components": ["Layout"],
+      "children": ["RangerButton", "RunemageButton", "DemolitionistButton"]
+    },
+    {
+      "name": "SelectedLabel",
+      "parent": "Canvas",
+      "components": ["Label"],
+      "bind": "CharacterSelectController.selectedLabel"
+    },
+    {
+      "name": "SummaryLabel",
+      "parent": "Canvas",
+      "components": ["Label"],
+      "bind": "CharacterSelectController.summaryLabel"
+    },
+    {
+      "name": "DetailLabel",
+      "parent": "Canvas",
+      "components": ["Label"],
+      "bind": "CharacterSelectController.detailLabel"
+    },
+    {
+      "name": "OwnedLabel",
+      "parent": "Canvas",
+      "components": ["Label"],
+      "bind": "CharacterSelectController.ownedLabel"
+    },
+    {
+      "name": "FooterLabel",
+      "parent": "Canvas",
+      "components": ["Label"],
+      "bind": "CharacterSelectController.footerLabel"
+    },
+    {
+      "name": "BottomActions",
+      "parent": "Canvas",
+      "components": ["Layout"],
+      "children": ["BackButton", "StartBattleButton"]
+    }
+  ],
+  "buttons": [
+    { "name": "RangerButton", "handler": "selectRanger" },
+    { "name": "RunemageButton", "handler": "selectRunemage" },
+    { "name": "DemolitionistButton", "handler": "selectDemolitionist" },
+    { "name": "BackButton", "handler": "backToMenu" },
+    { "name": "StartBattleButton", "handler": "startBattle" }
+  ]
+}

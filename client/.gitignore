@@ -1,0 +1,18 @@
+# Cocos Creator generated
+/build/
+/library/
+/local/
+/profiles/
+/settings/
+/temp/
+/.creator/
+
+# Tooling outputs
+/dist/
+/node_modules/
+/art/jobs/
+/art/renders/
+
+# OS files
+.DS_Store
+Thumbs.db

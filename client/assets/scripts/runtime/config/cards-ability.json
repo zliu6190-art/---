@@ -1,0 +1,97 @@
+[
+  {
+    "id": "multi_shot_upgrade",
+    "name": "连发改良",
+    "category": "permanent_ability",
+    "targetType": "none",
+    "rarity": "epic",
+    "stackRule": "unique",
+    "description": "普通攻击额外命中 1 个目标。",
+    "effects": [
+      { "kind": "grant_extra_target", "value": 1 }
+    ]
+  },
+  {
+    "id": "critical_echo",
+    "name": "暴击回响",
+    "category": "permanent_ability",
+    "targetType": "none",
+    "rarity": "epic",
+    "stackRule": "unique",
+    "description": "暴击时追加一次 40% 伤害。",
+    "effects": [
+      { "kind": "crit_echo", "value": 0.4 }
+    ]
+  },
+  {
+    "id": "armor_plating",
+    "name": "重装甲片",
+    "category": "permanent_ability",
+    "targetType": "none",
+    "rarity": "rare",
+    "stackRule": "unique",
+    "description": "最大生命和防御永久提升 25%。",
+    "effects": [
+      { "kind": "stat_modifier", "stat": "maxHp", "mode": "multiply", "value": 1.25 },
+      { "kind": "stat_modifier", "stat": "defense", "mode": "multiply", "value": 1.25 }
+    ]
+  },
+  {
+    "id": "quick_winder",
+    "name": "迅捷机括",
+    "category": "permanent_ability",
+    "targetType": "none",
+    "rarity": "rare",
+    "stackRule": "unique",
+    "description": "攻击间隔永久缩短 15%。",
+    "effects": [
+      { "kind": "stat_modifier", "stat": "attackIntervalMultiplier", "mode": "multiply", "value": 0.85 }
+    ]
+  },
+  {
+    "id": "widened_blast",
+    "name": "巫能扩散",
+    "category": "permanent_ability",
+    "targetType": "none",
+    "rarity": "rare",
+    "stackRule": "unique",
+    "description": "攻击范围永久提升 15%。",
+    "effects": [
+      { "kind": "stat_modifier", "stat": "range", "mode": "multiply", "value": 1.15 }
+    ]
+  },
+  {
+    "id": "echo_amplifier",
+    "name": "残响增幅",
+    "category": "permanent_ability",
+    "targetType": "none",
+    "rarity": "epic",
+    "stackRule": "unique",
+    "description": "所有限时增益持续时间提升 25%。",
+    "effects": []
+  },
+  {
+    "id": "execution_mastery",
+    "name": "处决专精",
+    "category": "permanent_ability",
+    "targetType": "none",
+    "rarity": "epic",
+    "stackRule": "unique",
+    "description": "对生命低于 30% 的敌人伤害提高 35%。",
+    "effects": [
+      { "kind": "execute_bonus", "threshold": 0.3, "value": 1.35 }
+    ]
+  },
+  {
+    "id": "greedy_contract",
+    "name": "贪婪契约",
+    "category": "permanent_ability",
+    "targetType": "none",
+    "rarity": "epic",
+    "stackRule": "unique",
+    "description": "金币掉落提高 40%，但最大生命降低 10%。",
+    "effects": [
+      { "kind": "stat_modifier", "stat": "maxHp", "mode": "multiply", "value": 0.9 }
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+# Root logs and scratch files
+*.log
+hf-*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cocos generated
+client/build/
+client/dist/
+client/library/
+client/local/
+client/node_modules/
+client/profiles/
+client/temp/
+client/.creator/
+client/settings/
+
+# Unity generated
+wechatgame/Library/
+wechatgame/Logs/
+wechatgame/Temp/
+wechatgame/UserSettings/
+wechatgame/obj/
+wechatgame/*.csproj
+wechatgame/*.suo
+wechatgame/*.user
+wechatgame/*.userprefs
+
+# Editor folders
+.vs/
+.vscode/

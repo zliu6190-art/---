@@ -1,0 +1,35 @@
+{
+  "version": "dark-cartoon-2d-v1",
+  "workflowVersion": "comfyui-dark-cartoon-2d-v1",
+  "candidateCount": 4,
+  "defaultCheckpoint": "sd_xl_base_1.0.safetensors",
+  "output": {
+    "width": 1024,
+    "height": 1024
+  },
+  "sampler": {
+    "steps": 28,
+    "cfg": 6.5,
+    "samplerName": "euler",
+    "scheduler": "normal",
+    "denoise": 1
+  },
+  "positiveBase": "dark cartoon 2d game sprite, full body, single subject, centered composition, three quarter view, crisp silhouette, clean outline, stylized fantasy rendering, painterly cel shading, production-ready game asset, no scenery",
+  "negativeBase": "text, watermark, logo, border, frame, close up crop, multiple characters, duplicated limbs, malformed anatomy, photo realism, realistic skin, hard 3d render, blurry, muddy colors, cluttered background, environment scene, weapon cut off",
+  "backgroundInstruction": "flat chroma green backdrop, isolated subject, no floor shadow, transparent background ready",
+  "lora": {
+    "filename": "dnd_cover_artwork.safetensors",
+    "instancePrompt": "dungeons and dragons cover artwork",
+    "strengthModel": 0.9,
+    "strengthClip": 0.9
+  },
+  "alphaProcessing": {
+    "keyColor": [32, 252, 32],
+    "tolerance": 52,
+    "featherTolerance": 76
+  },
+  "rendering": {
+    "pollIntervalMs": 1500,
+    "timeoutMs": 300000
+  }
+}

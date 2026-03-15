@@ -1,0 +1,10 @@
+export { createGameDatabase } from "./core/database.js";
+export { BattleEngine } from "./core/battle-engine.js";
+export { BattleService } from "./services/battle-service.js";
+export { ProfileService } from "./services/profile-service.js";
+export { CloudSyncService } from "./services/cloud-sync-service.js";
+export { AuthService } from "./services/auth-service.js";
+export { SceneFlow } from "./services/scene-flow.js";
+export { SceneStateService } from "./services/scene-state-service.js";
+export { appContext, AppContext } from "./services/app-context.js";
+export type * from "./core/types.js";

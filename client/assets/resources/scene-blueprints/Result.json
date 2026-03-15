@@ -1,0 +1,43 @@
+{
+  "scene": "Result",
+  "description": "战斗结算场景，展示胜负、金币和宝箱。",
+  "nodes": [
+    {
+      "name": "Canvas",
+      "components": ["Canvas", "UITransform", "Widget"]
+    },
+    {
+      "name": "ResultLabel",
+      "parent": "Canvas",
+      "components": ["Label"],
+      "bind": "ResultSceneController.resultLabel"
+    },
+    {
+      "name": "WaveLabel",
+      "parent": "Canvas",
+      "components": ["Label"],
+      "bind": "ResultSceneController.waveLabel"
+    },
+    {
+      "name": "GoldLabel",
+      "parent": "Canvas",
+      "components": ["Label"],
+      "bind": "ResultSceneController.goldLabel"
+    },
+    {
+      "name": "ChestLabel",
+      "parent": "Canvas",
+      "components": ["Label"],
+      "bind": "ResultSceneController.chestLabel"
+    },
+    {
+      "name": "TipLabel",
+      "parent": "Canvas",
+      "components": ["Label"],
+      "bind": "ResultSceneController.tipLabel"
+    }
+  ],
+  "buttons": [
+    { "name": "BackButton", "handler": "backToMenu" }
+  ]
+}

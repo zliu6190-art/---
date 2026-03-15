@@ -1,0 +1,113 @@
+[
+  {
+    "index": 1,
+    "kind": "normal",
+    "spawns": [
+      { "monsterId": "bone_grunt", "lane": 1, "count": 3, "startTime": 0, "interval": 1.1 },
+      { "monsterId": "grave_bat", "lane": 0, "count": 1, "startTime": 2.4, "interval": 0.6 }
+    ]
+  },
+  {
+    "index": 2,
+    "kind": "normal",
+    "spawns": [
+      { "monsterId": "bone_grunt", "lane": 0, "count": 2, "startTime": 0, "interval": 1.3 },
+      { "monsterId": "bone_grunt", "lane": 2, "count": 2, "startTime": 0.8, "interval": 1.3 },
+      { "monsterId": "grave_bat", "lane": 1, "count": 2, "startTime": 2.3, "interval": 0.8 }
+    ]
+  },
+  {
+    "index": 3,
+    "kind": "normal",
+    "spawns": [
+      { "monsterId": "shield_skeleton", "lane": 1, "count": 2, "startTime": 0, "interval": 2.1 },
+      { "monsterId": "grave_bat", "lane": 0, "count": 2, "startTime": 1.2, "interval": 0.7 },
+      { "monsterId": "grave_bat", "lane": 2, "count": 2, "startTime": 1.2, "interval": 0.7 }
+    ]
+  },
+  {
+    "index": 4,
+    "kind": "elite",
+    "spawns": [
+      { "monsterId": "crypt_priest", "lane": 1, "count": 1, "startTime": 0, "interval": 0.1 },
+      { "monsterId": "bone_grunt", "lane": 0, "count": 2, "startTime": 1.4, "interval": 1.2 },
+      { "monsterId": "bone_grunt", "lane": 2, "count": 2, "startTime": 1.4, "interval": 1.2 }
+    ]
+  },
+  {
+    "index": 5,
+    "kind": "normal",
+    "spawns": [
+      { "monsterId": "shield_skeleton", "lane": 0, "count": 2, "startTime": 0, "interval": 1.6 },
+      { "monsterId": "bone_archer", "lane": 2, "count": 2, "startTime": 0.5, "interval": 1.9 },
+      { "monsterId": "grave_bat", "lane": 1, "count": 3, "startTime": 2.4, "interval": 0.7 }
+    ]
+  },
+  {
+    "index": 6,
+    "kind": "normal",
+    "spawns": [
+      { "monsterId": "bone_archer", "lane": 0, "count": 2, "startTime": 0, "interval": 1.4 },
+      { "monsterId": "bone_archer", "lane": 2, "count": 2, "startTime": 0.2, "interval": 1.4 },
+      { "monsterId": "shield_skeleton", "lane": 1, "count": 3, "startTime": 1.4, "interval": 1.7 }
+    ]
+  },
+  {
+    "index": 7,
+    "kind": "normal",
+    "spawns": [
+      { "monsterId": "bone_grunt", "lane": 0, "count": 3, "startTime": 0, "interval": 1.1 },
+      { "monsterId": "bone_grunt", "lane": 2, "count": 3, "startTime": 0.4, "interval": 1.1 },
+      { "monsterId": "bone_archer", "lane": 1, "count": 2, "startTime": 2.2, "interval": 1.5 },
+      { "monsterId": "grave_bat", "lane": 1, "count": 2, "startTime": 3.4, "interval": 0.8 }
+    ]
+  },
+  {
+    "index": 8,
+    "kind": "elite",
+    "spawns": [
+      { "monsterId": "stitched_butcher", "lane": 1, "count": 1, "startTime": 0, "interval": 0.1 },
+      { "monsterId": "shield_skeleton", "lane": 0, "count": 2, "startTime": 0.8, "interval": 1.4 },
+      { "monsterId": "shield_skeleton", "lane": 2, "count": 2, "startTime": 0.8, "interval": 1.4 }
+    ]
+  },
+  {
+    "index": 9,
+    "kind": "normal",
+    "spawns": [
+      { "monsterId": "bone_archer", "lane": 0, "count": 2, "startTime": 0, "interval": 1.1 },
+      { "monsterId": "bone_archer", "lane": 2, "count": 2, "startTime": 0, "interval": 1.1 },
+      { "monsterId": "shield_skeleton", "lane": 1, "count": 2, "startTime": 1.5, "interval": 1.4 },
+      { "monsterId": "grave_bat", "lane": 1, "count": 4, "startTime": 2.8, "interval": 0.5 }
+    ]
+  },
+  {
+    "index": 10,
+    "kind": "normal",
+    "spawns": [
+      { "monsterId": "shield_skeleton", "lane": 0, "count": 2, "startTime": 0, "interval": 1.5 },
+      { "monsterId": "shield_skeleton", "lane": 2, "count": 2, "startTime": 0.3, "interval": 1.5 },
+      { "monsterId": "crypt_priest", "lane": 1, "count": 1, "startTime": 1.7, "interval": 0.1 },
+      { "monsterId": "bone_grunt", "lane": 1, "count": 3, "startTime": 2.6, "interval": 1 }
+    ]
+  },
+  {
+    "index": 11,
+    "kind": "normal",
+    "spawns": [
+      { "monsterId": "grave_bat", "lane": 0, "count": 3, "startTime": 0, "interval": 0.7 },
+      { "monsterId": "grave_bat", "lane": 2, "count": 3, "startTime": 0.2, "interval": 0.7 },
+      { "monsterId": "bone_archer", "lane": 1, "count": 3, "startTime": 1.6, "interval": 1.2 },
+      { "monsterId": "shield_skeleton", "lane": 1, "count": 2, "startTime": 2.7, "interval": 1.4 }
+    ]
+  },
+  {
+    "index": 12,
+    "kind": "boss",
+    "spawns": [
+      { "monsterId": "death_lord", "lane": 1, "count": 1, "startTime": 0, "interval": 0.1 },
+      { "monsterId": "bone_grunt", "lane": 0, "count": 2, "startTime": 4.5, "interval": 0.8 },
+      { "monsterId": "bone_grunt", "lane": 2, "count": 2, "startTime": 4.5, "interval": 0.8 }
+    ]
+  }
+]

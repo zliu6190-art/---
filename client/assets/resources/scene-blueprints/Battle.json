@@ -1,0 +1,124 @@
+{
+  "scene": "Battle",
+  "description": "战斗主场景，上方战场，中部信息，下方卡牌与能力选择按钮。",
+  "nodes": [
+    {
+      "name": "Canvas",
+      "components": ["Canvas", "UITransform", "Widget"]
+    },
+    {
+      "name": "TopHUD",
+      "parent": "Canvas",
+      "components": ["Layout"],
+      "children": ["WaveLabel", "StatusLabel"]
+    },
+    {
+      "name": "WaveLabel",
+      "parent": "TopHUD",
+      "components": ["Label"],
+      "bind": "BattleSceneController.waveLabel"
+    },
+    {
+      "name": "StatusLabel",
+      "parent": "TopHUD",
+      "components": ["Label"],
+      "bind": "BattleSceneController.statusLabel"
+    },
+    {
+      "name": "Battlefield",
+      "parent": "Canvas",
+      "components": ["Sprite", "UITransform"],
+      "notes": "3 车道战场，可先只放占位背景。"
+    },
+    {
+      "name": "MidPanel",
+      "parent": "Canvas",
+      "components": ["Layout"],
+      "children": ["HeroLabel", "RewardLabel", "LaneLabel"]
+    },
+    {
+      "name": "HeroLabel",
+      "parent": "MidPanel",
+      "components": ["Label"],
+      "bind": "BattleSceneController.heroLabel"
+    },
+    {
+      "name": "RewardLabel",
+      "parent": "MidPanel",
+      "components": ["Label"],
+      "bind": "BattleSceneController.rewardLabel"
+    },
+    {
+      "name": "LaneLabel",
+      "parent": "MidPanel",
+      "components": ["Label"],
+      "bind": "BattleSceneController.laneLabel"
+    },
+    {
+      "name": "HandPanel",
+      "parent": "Canvas",
+      "components": ["Layout"],
+      "children": ["HandLabel", "PendingLabel", "AbilityLabel", "TipLabel"]
+    },
+    {
+      "name": "HandLabel",
+      "parent": "HandPanel",
+      "components": ["Label"],
+      "bind": "BattleSceneController.handLabel"
+    },
+    {
+      "name": "PendingLabel",
+      "parent": "HandPanel",
+      "components": ["Label"],
+      "bind": "BattleSceneController.pendingLabel"
+    },
+    {
+      "name": "AbilityLabel",
+      "parent": "HandPanel",
+      "components": ["Label"],
+      "bind": "BattleSceneController.abilityLabel"
+    },
+    {
+      "name": "TipLabel",
+      "parent": "HandPanel",
+      "components": ["Label"],
+      "bind": "BattleSceneController.tipLabel"
+    },
+    {
+      "name": "ActionRow",
+      "parent": "Canvas",
+      "components": ["Layout"],
+      "children": [
+        "SupportCardButton",
+        "LeftLaneButton",
+        "CenterLaneButton",
+        "RightLaneButton",
+        "BackToMenuButton"
+      ]
+    },
+    {
+      "name": "AbilityRow",
+      "parent": "Canvas",
+      "components": ["Layout"],
+      "children": [
+        "AbilityButton1",
+        "AbilityButton2",
+        "AbilityButton3",
+        "AbilityButton4",
+        "AbilityButton5"
+      ]
+    }
+  ],
+  "buttons": [
+    { "name": "SupportCardButton", "handler": "playFirstSupportCard" },
+    { "name": "LeftLaneButton", "handler": "playFirstAttackCardOnLeftLane" },
+    { "name": "CenterLaneButton", "handler": "playFirstAttackCardOnCenterLane" },
+    { "name": "RightLaneButton", "handler": "playFirstAttackCardOnRightLane" },
+    { "name": "AbilityButton1", "handler": "chooseAbility1" },
+    { "name": "AbilityButton2", "handler": "chooseAbility2" },
+    { "name": "AbilityButton3", "handler": "chooseAbility3" },
+    { "name": "AbilityButton4", "handler": "chooseAbility4" },
+    { "name": "AbilityButton5", "handler": "chooseAbility5" },
+    { "name": "BackToMenuButton", "handler": "backToMenu" }
+  ]
+}

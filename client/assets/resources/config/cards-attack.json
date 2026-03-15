@@ -1,0 +1,100 @@
+[
+  {
+    "id": "piercing_arrow",
+    "name": "穿刺箭",
+    "category": "attack_skill",
+    "targetType": "enemy",
+    "rarity": "common",
+    "stackRule": "unique",
+    "description": "对单体造成高额直接伤害。",
+    "effects": [
+      { "kind": "damage", "value": 42 }
+    ]
+  },
+  {
+    "id": "burst_flask",
+    "name": "爆裂火瓶",
+    "category": "attack_skill",
+    "targetType": "lane",
+    "rarity": "common",
+    "stackRule": "unique",
+    "description": "对一条车道的小范围敌人造成伤害。",
+    "effects": [
+      { "kind": "lane_damage", "value": 26 }
+    ]
+  },
+  {
+    "id": "frost_bind",
+    "name": "寒霜禁锢",
+    "category": "attack_skill",
+    "targetType": "lane",
+    "rarity": "rare",
+    "stackRule": "unique",
+    "description": "使目标车道敌人减速 50%，持续 4 秒。",
+    "effects": [
+      { "kind": "slow", "value": 0.5, "duration": 4 }
+    ]
+  },
+  {
+    "id": "seismic_slam",
+    "name": "震荡锤击",
+    "category": "attack_skill",
+    "targetType": "enemy",
+    "rarity": "rare",
+    "stackRule": "unique",
+    "description": "对单体造成伤害并眩晕 1 秒。",
+    "effects": [
+      { "kind": "damage", "value": 34 },
+      { "kind": "stun", "duration": 1 }
+    ]
+  },
+  {
+    "id": "chain_lightning",
+    "name": "连锁闪电",
+    "category": "attack_skill",
+    "targetType": "enemy",
+    "rarity": "rare",
+    "stackRule": "unique",
+    "description": "在最多 3 个敌人之间弹射。",
+    "effects": [
+      { "kind": "chain_damage", "value": 22, "chains": 3 }
+    ]
+  },
+  {
+    "id": "poison_blade",
+    "name": "毒刃投掷",
+    "category": "attack_skill",
+    "targetType": "enemy",
+    "rarity": "common",
+    "stackRule": "unique",
+    "description": "对单体造成伤害并附加持续伤害。",
+    "effects": [
+      { "kind": "damage", "value": 18 },
+      { "kind": "dot", "value": 6, "duration": 6, "interval": 1 }
+    ]
+  },
+  {
+    "id": "arrow_rain",
+    "name": "箭雨",
+    "category": "attack_skill",
+    "targetType": "lane",
+    "rarity": "rare",
+    "stackRule": "unique",
+    "description": "对一条车道造成持续压制伤害。",
+    "effects": [
+      { "kind": "lane_damage", "value": 18 }
+    ]
+  },
+  {
+    "id": "armor_mark",
+    "name": "破甲印记",
+    "category": "attack_skill",
+    "targetType": "enemy",
+    "rarity": "common",
+    "stackRule": "unique",
+    "description": "目标防御降低 40%，持续 6 秒。",
+    "effects": [
+      { "kind": "armor_break", "value": 0.4, "duration": 6 }
+    ]
+  }
+]

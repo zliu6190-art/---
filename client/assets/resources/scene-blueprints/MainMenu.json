@@ -1,0 +1,70 @@
+{
+  "scene": "MainMenu",
+  "description": "主界面，展示局外摘要并提供四个入口按钮。",
+  "nodes": [
+    {
+      "name": "Canvas",
+      "components": ["Canvas", "UITransform", "Widget"]
+    },
+    {
+      "name": "TopBar",
+      "parent": "Canvas",
+      "components": ["Layout"],
+      "children": ["GoldLabel", "ChestLabel", "RosterLabel"]
+    },
+    {
+      "name": "GoldLabel",
+      "parent": "TopBar",
+      "components": ["Label"],
+      "bind": "MainMenuController.goldLabel"
+    },
+    {
+      "name": "ChestLabel",
+      "parent": "TopBar",
+      "components": ["Label"],
+      "bind": "MainMenuController.chestLabel"
+    },
+    {
+      "name": "RosterLabel",
+      "parent": "TopBar",
+      "components": ["Label"],
+      "bind": "MainMenuController.rosterLabel"
+    },
+    {
+      "name": "EntryRow",
+      "parent": "Canvas",
+      "components": ["Layout"],
+      "children": ["WarehouseButton", "ShopButton", "CharactersButton"]
+    },
+    {
+      "name": "CenterPanel",
+      "parent": "Canvas",
+      "components": ["Sprite", "UITransform"],
+      "children": ["PanelTitleLabel", "PanelContentLabel", "StartBattleButton"]
+    },
+    {
+      "name": "PanelTitleLabel",
+      "parent": "CenterPanel",
+      "components": ["Label"],
+      "bind": "MainMenuController.panelTitleLabel"
+    },
+    {
+      "name": "PanelContentLabel",
+      "parent": "CenterPanel",
+      "components": ["Label"],
+      "bind": "MainMenuController.panelContentLabel"
+    },
+    {
+      "name": "FooterLabel",
+      "parent": "Canvas",
+      "components": ["Label"],
+      "bind": "MainMenuController.footerLabel"
+    }
+  ],
+  "buttons": [
+    { "name": "WarehouseButton", "handler": "onWarehouseClicked" },
+    { "name": "ShopButton", "handler": "onShopClicked" },
+    { "name": "CharactersButton", "handler": "onCharactersClicked" },
+    { "name": "StartBattleButton", "handler": "onStartBattleClicked" }
+  ]
+}

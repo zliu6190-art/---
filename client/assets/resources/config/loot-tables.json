@@ -1,0 +1,38 @@
+[
+  {
+    "id": "normal_undead",
+    "cardDropChance": 0.75,
+    "supportWeight": 0.58,
+    "attackWeight": 0.42,
+    "chestDropChance": 0.08,
+    "chestWeights": {
+      "wood": 0.85,
+      "silver": 0.15,
+      "gold": 0.0
+    }
+  },
+  {
+    "id": "elite_undead",
+    "cardDropChance": 1.0,
+    "supportWeight": 0.5,
+    "attackWeight": 0.5,
+    "chestDropChance": 0.35,
+    "chestWeights": {
+      "wood": 0.35,
+      "silver": 0.5,
+      "gold": 0.15
+    }
+  },
+  {
+    "id": "boss_undead",
+    "cardDropChance": 1.0,
+    "supportWeight": 0.35,
+    "attackWeight": 0.65,
+    "chestDropChance": 1.0,
+    "chestWeights": {
+      "wood": 0.0,
+      "silver": 0.55,
+      "gold": 0.45
+    }
+  }
+]

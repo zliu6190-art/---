@@ -1,0 +1,25 @@
+{
+  "name": "wechatgame-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node dist/tests/battle-engine.test.js",
+    "validate:config": "node ../tools/validate-config.mjs",
+    "sync:cocos": "node ../tools/export-cocos-assets.mjs",
+    "art:prepare": "node ../tools/art-prepare.mjs",
+    "art:render": "node ../tools/art-render.mjs",
+    "art:publish": "node ../tools/art-publish.mjs",
+    "test:art-pipeline": "node ../tools/test-art-pipeline.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  },
+  "creator": {
+    "version": "3.8.8"
+  },
+  "uuid": "d557f17f-aef9-4cdc-b20f-fc6d3c24dc97"
+}

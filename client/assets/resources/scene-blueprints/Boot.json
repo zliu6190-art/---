@@ -1,0 +1,28 @@
+{
+  "scene": "Boot",
+  "description": "启动场景，负责登录、拉档和跳转主界面。",
+  "nodes": [
+    {
+      "name": "Canvas",
+      "components": ["Canvas", "UITransform", "Widget"]
+    },
+    {
+      "name": "Background",
+      "parent": "Canvas",
+      "components": ["Sprite", "Widget"],
+      "notes": "纯色或渐变背景即可。"
+    },
+    {
+      "name": "StatusLabel",
+      "parent": "Canvas",
+      "components": ["Label"],
+      "bind": "BootSceneController.statusLabel"
+    },
+    {
+      "name": "DetailLabel",
+      "parent": "Canvas",
+      "components": ["Label"],
+      "bind": "BootSceneController.detailLabel"
+    }
+  ]
+}

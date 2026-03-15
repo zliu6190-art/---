@@ -1,0 +1,108 @@
+{
+  "_meta": {
+    "workflowVersion": "comfyui-dark-cartoon-2d-v1",
+    "description": "Core ComfyUI API workflow using only built-in nodes. It renders against a flat chroma backdrop so the Node pipeline can convert the result into an RGBA sprite without relying on custom nodes."
+  },
+  "prompt": {
+    "4": {
+      "inputs": {
+        "ckpt_name": "{{checkpoint}}"
+      },
+      "class_type": "CheckpointLoaderSimple"
+    },
+    "5": {
+      "inputs": {
+        "lora_name": "{{lora_name}}",
+        "strength_model": "{{lora_strength_model}}",
+        "strength_clip": "{{lora_strength_clip}}",
+        "model": [
+          "4",
+          0
+        ],
+        "clip": [
+          "4",
+          1
+        ]
+      },
+      "class_type": "LoraLoader"
+    },
+    "6": {
+      "inputs": {
+        "width": "{{width}}",
+        "height": "{{height}}",
+        "batch_size": 1
+      },
+      "class_type": "EmptyLatentImage"
+    },
+    "7": {
+      "inputs": {
+        "text": "{{prompt_positive}}",
+        "clip": [
+          "5",
+          1
+        ]
+      },
+      "class_type": "CLIPTextEncode"
+    },
+    "8": {
+      "inputs": {
+        "text": "{{prompt_negative}}",
+        "clip": [
+          "5",
+          1
+        ]
+      },
+      "class_type": "CLIPTextEncode"
+    },
+    "9": {
+      "inputs": {
+        "seed": "{{seed}}",
+        "steps": "{{steps}}",
+        "cfg": "{{cfg}}",
+        "sampler_name": "{{sampler_name}}",
+        "scheduler": "{{scheduler}}",
+        "denoise": "{{denoise}}",
+        "model": [
+          "5",
+          0
+        ],
+        "positive": [
+          "7",
+          0
+        ],
+        "negative": [
+          "8",
+          0
+        ],
+        "latent_image": [
+          "6",
+          0
+        ]
+      },
+      "class_type": "KSampler"
+    },
+    "10": {
+      "inputs": {
+        "samples": [
+          "9",
+          0
+        ],
+        "vae": [
+          "4",
+          2
+        ]
+      },
+      "class_type": "VAEDecode"
+    },
+    "11": {
+      "inputs": {
+        "filename_prefix": "{{filename_prefix}}",
+        "images": [
+          "10",
+          0
+        ]
+      },
+      "class_type": "SaveImage"
+    }
+  }
+}
